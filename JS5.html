@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Dashboard - Quiz Event</title>
+  <link rel="stylesheet" href="JS5.css" />
+  <script defer src="JS.js"></script>
+</head>
+<body>
+  <h2>Quiz Event</h2>
+  <br><br><br>
+
+  <div class="container" id="registration">
+    <h3 style="text-align: center; color: #ff4c4c;">Register</h3>
+    <label>Name:</label>
+    <input type="text" id="name" style="width: 530px;">
+    <label>Email:</label>
+    <input type="email" id="email" style="width: 530px;">
+    <label>Age:</label>
+    <input type="number" id="age" style="width: 530px;">
+    <button onclick="register()">Register</button>
+    <p class="error" id="regError"></p>
+  </div>
+
+  <div class="container" id="quizSection" style="display:none;">
+    <h3 style="color:#ff4c4c;">Mini Quiz</h3>
+    <form id="quizForm"></form>
+    <button type="button" onclick="submitQuiz()">Submit</button>
+
+    <div id="loading" style="display:none; text-align:center;">
+      <div class="loader"></div>
+      <p style="color:#ff4c4c;">Calculating your result...</p>
+    </div>
+  </div>
+
+  <div class="container" id="result" style="display:none;">
+    <h3 style="color:#ff4c4c;">Result Summary</h3>
+    <p id="summary"></p>
+    <pre id="jsonOutput"></pre>
+  </div>
+</body>
+</html>
